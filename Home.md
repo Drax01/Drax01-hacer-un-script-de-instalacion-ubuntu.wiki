@@ -60,11 +60,13 @@ Note que el archivo cambia el color, inicialmente lo vimos de color blanco, ahor
 
 ![](https://github.com/Drax01/Drax01-hacer-un-script-de-instalacion-ubuntu/blob/master/permisos3.png?raw=true)
 
-ahora podemos guardar nuestro script y ejecutarlo después de instalar nuestro ubuntu por primera vez, para ejecutarlo debemos ubicarnos donde lo tenemos guardado y lo ejecutamos de la siguiente manera:
+ahora podemos guardar nuestro script en un pendrive (memoria usb) y ejecutarlo después de formatear e instalar nuestro ubuntu por primera vez, para ejecutarlo debemos ubicarnos donde lo tenemos guardado y lo ejecutamos de la siguiente manera:
 
 ./ubuntu_daniel
 
 y presionamos la tecla enter.
+
+![](https://github.com/Drax01/Drax01-hacer-un-script-de-instalacion-ubuntu/blob/master/ejecutar.png?raw=true)
 
 4. Tips adicionales
 
