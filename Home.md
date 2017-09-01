@@ -72,96 +72,12 @@ y presionamos la tecla enter.
 
 * si queremos agregar cuadros de diálogos como informativos o un cuadro para ingresar la contraseña de sudo utilizaremos la aplicación Zenity, en este caso lo usare para solicitar la contraseña de sudo y un mensaje de finalización de la instalación, esto seria de la siguiente manera:
 
-#!/bin/bash
-while ! zenity --password| sudo -S cat /dev/null >/dev/null; do
-    if $(zenity --question --text="Contraseña incorrecta, ¿Desea cancelar la instalación?"); then
-      echo "No hay entrada de la aplicación"
-      return; exit
-    fi
-  done
-    echo "$appEntry" | sudo -S tee ${launcher}
-    sudo
-sudo apt update
-sudo apt install ubuntu-restricted-extras
-sudo apt-get install flashplugin-installer
-sudo apt install libdvdread4
-sudo /usr/share/doc/libdvdread4/install-css.sh
-sudo apt-get install rar unace p7zip p7zip-full p7zip-rar unrar lzip lhasa arj sharutils mpack lzma lzop cabextract
-sudo apt-get install gdebi
-sudo apt-get install htop
-sudo apt-get install openssh-server
-sudo apt-get install openssh-client
-sudo /etc/init.d/ssh start
-sudo apt-get samba
-sudo service smbd start
-sudo apt-get install chromium-browser
-sudo apt-get autoremove
-
-zenity --info \
-
---text="Instalacion Exitosa, gracias por usar el script"
+![](https://github.com/Drax01/Drax01-hacer-un-script-de-instalacion-ubuntu/blob/master/zenity1.png?raw=true)
 
 * También podemos mejorar el aspecto interno de nuestro script con comentarios (para los comentarios se debe poner al iniciar cada renglón el signo númeral #) y separando en renglones los comandos:
 
-#!/bin/bash
+![](https://github.com/Drax01/Drax01-hacer-un-script-de-instalacion-ubuntu/blob/master/zenity2.png?raw=true)
 
-while ! zenity --password| sudo -S cat /dev/null >/dev/null; do
-    if $(zenity --question --text="Contraseña incorrecta, ¿Desea cancelar la instalación?"); then
-      echo "No hay entrada de la aplicación"
-      return; exit
-    fi
-  done
-    echo "$appEntry" | sudo -S tee ${launcher}
-    sudo
+Zenity es una gran aplicación para nuestros proyectos de script, si desean saber más, esta es el manual de zenity:
 
-#Actualización del sistema
-
-sudo apt update
-
-#Instalación de paquetes restringidos
-
-sudo apt install ubuntu-restricted-extras
-
-#Plugin de flash
-
-sudo apt-get install flashplugin-installer
-
-#Soporte para DVD encriptados
-
-sudo apt install libdvdread4
-sudo /usr/share/doc/libdvdread4/install-css.sh
-
-#Soporte para aplicaciones de compresión
-
-sudo apt-get install rar unace p7zip p7zip-full p7zip-rar unrar lzip lhasa arj sharutils mpack lzma lzop cabextract
-
-#Instalación de gdebi
-
-sudo apt-get install gdebi
-
-#Instalación de htop
-
-sudo apt-get install htop
-
-#open ssh servidor y cliente
-
-sudo apt-get install openssh-server
-sudo apt-get install openssh-client
-sudo /etc/init.d/ssh start
-
-#instalación de samba
-
-sudo apt-get samba
-sudo service smbd start
-
-#instalación de chromium
-
-sudo apt-get install chromium-browser
-
-#Depurar paquetes antiguos
-
-sudo apt-get autoremove
-
-zenity --info \
-
---text="Instalacion Exitosa, gracias por usar el script"
+[https://help.gnome.org/users/zenity/stable/index.html.es](https://help.gnome.org/users/zenity/stable/index.html.es)
