@@ -38,11 +38,27 @@ guardamos el archivo con la extención sh; ejemplo: ubuntu_daniel.sh (recomiendo
 
 ![](https://github.com/Drax01/Drax01-hacer-un-script-de-instalacion-ubuntu/blob/master/guardar2.png?raw=true)
 
+Al quedar guardado con la extensión "sh" verán que el contenido del archivo tendrá en algunos textos colores diferentes de forma automática, como se muestra en la siguiente imagen:
+
 ![](https://github.com/Drax01/Drax01-hacer-un-script-de-instalacion-ubuntu/blob/master/guardar3.png?raw=true)
+
+* El color azul: significa un comentario, que es solo visible dentro del script y no realizara ningún cambio o ejecutara ninguna sentencia al sistema operativo; es solo informativo.
+
+* El color rojo: nos identifica un comando que reconoce nuestro sistema operativo y este si afecta el sistema operativo.
+
+* Color negro: son comandos que no son propios del sistema operativo pero en conjunto de los comandos del sistema ejecutara alguna acción.
 
 ingresamos a nuestra terminal, nos ubicamos en el directorio donde guardamos nuestro script y vamos a darle permisos de ejecución, el comando es:
 
 chmod -x ubutu_daniel.sh
+
+![](https://github.com/Drax01/Drax01-hacer-un-script-de-instalacion-ubuntu/blob/master/permisos.png?raw=true)
+
+![](https://github.com/Drax01/Drax01-hacer-un-script-de-instalacion-ubuntu/blob/master/permisos2.png?raw=true)
+
+Note que el archivo cambia el color, inicialmente lo vimos de color blanco, ahora nos aparece de color verde:
+
+![](https://github.com/Drax01/Drax01-hacer-un-script-de-instalacion-ubuntu/blob/master/permisos3.png?raw=true)
 
 ahora podemos guardar nuestro script y ejecutarlo después de instalar nuestro ubuntu por primera vez, para ejecutarlo debemos ubicarnos donde lo tenemos guardado y lo ejecutamos de la siguiente manera:
 
