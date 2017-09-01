@@ -78,6 +78,6 @@ y presionamos la tecla enter.
 
 ![](https://github.com/Drax01/Drax01-hacer-un-script-de-instalacion-ubuntu/blob/master/zenity2.png?raw=true)
 
-Zenity es una gran aplicación para nuestros proyectos de script, si desean saber más, esta es el manual de zenity:
+Zenity es una gran aplicación para nuestros proyectos de script, si desean saber más, este es el manual de zenity:
 
 [https://help.gnome.org/users/zenity/stable/index.html.es](https://help.gnome.org/users/zenity/stable/index.html.es)
