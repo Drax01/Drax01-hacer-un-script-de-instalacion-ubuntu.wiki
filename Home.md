@@ -36,6 +36,10 @@ Abrimos un editor de texto plano (no aplica aplicaciones de ofimática como Libr
 
 guardamos el archivo con la extención sh; ejemplo: ubuntu_daniel.sh (recomiendo guardarlo con un nombre que no tenga mayúsculas y/o espacios entre caracteres, ya que ubuntu si los reconoce)
 
+![](https://github.com/Drax01/Drax01-hacer-un-script-de-instalacion-ubuntu/blob/master/guardar2.png?raw=true)
+
+![](https://github.com/Drax01/Drax01-hacer-un-script-de-instalacion-ubuntu/blob/master/guardar3.png?raw=true)
+
 ingresamos a nuestra terminal, nos ubicamos en el directorio donde guardamos nuestro script y vamos a darle permisos de ejecución, el comando es:
 
 chmod -x ubutu_daniel.sh
