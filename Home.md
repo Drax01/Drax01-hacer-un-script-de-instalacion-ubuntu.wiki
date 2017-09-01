@@ -1,5 +1,7 @@
 ## Hacer un script de instalación ubuntu
 
+Autor: José Daniel Cardona Nogueira
+
 # 1. Introducción
 
 Los script son archivos donde ingresamos instrucciones y estas instrucciones se comunica con nuestro sistema operativo. Con ellos podemos realizar un sin fin de procesos, en mi caso cree un script para automatizar las post-instalaciones de aplicaciones en Ubuntu-Linux después de instalar el sistema operativo.
@@ -30,7 +32,7 @@ Abrimos un editor de texto plano (no aplica aplicaciones de ofimática como Libr
 
 * Ahora digitemos por renglones los comandos de cada instalación nombradas en el punto 2 anteponiendo el comando sudo, quedando de la siguiente manera:
 
-/////////----------//////////imagen
+![](https://github.com/Drax01/Drax01-hacer-un-script-de-instalacion-ubuntu/blob/master/guardar1.png?raw=true)
 
 guardamos el archivo con la extención sh; ejemplo: ubuntu_daniel.sh (recomiendo guardarlo con un nombre que no tenga mayúsculas y/o espacios entre caracteres, ya que ubuntu si los reconoce)
 
