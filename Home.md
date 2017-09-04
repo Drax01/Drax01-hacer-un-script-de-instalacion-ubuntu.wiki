@@ -4,7 +4,7 @@ Autor: José Daniel Cardona Nogueira
 
 # 1. Introducción
 
-Los script son archivos donde ingresamos instrucciones y estas instrucciones se comunica con nuestro sistema operativo. Con ellos podemos realizar un sin fin de procesos, en mi caso cree un script para automatizar las post-instalaciones de aplicaciones en Ubuntu-Linux después de instalar el sistema operativo.
+Los script son archivos donde ingresamos instrucciones y estas instrucciones se comunica con nuestro sistema operativo. Con ellos podemos realizar un sin fin de procesos, en mi caso crear un script para automatizar las post-instalaciones de aplicaciones en Ubuntu-Linux después de instalar el sistema operativo.
 
 # 2. Que voy a instalar o hacer
 
@@ -20,12 +20,11 @@ Los script son archivos donde ingresamos instrucciones y estas instrucciones se 
 - instalar chromium
 - Depurar paquetes antiguos
 
-Estos son los paquetes que mas utilizo o que no deben faltarme, ya ustedes pueden realizar una búsqueda en internet de como instalar el programa que usted necesita por la terminal, ya que para que el script funcione el contenido del mismo deben ser por línea de comandos, a continuación de como se hace:
+Estos son los paquetes que mas utilizo o que no deben faltarme, ya ustedes pueden realizar una búsqueda en internet de como instalar el programa que usted necesita por la terminal, si quieren añadir mas aplicaciones al script, para que funcione, recuerden que debe ser por linea de comandos, a continuación de como se hace:
 
 # 3. Crear mi script
 
-* Vamos primero a real izarlo por el modo gráfico, posteriormente explicare. 
-Abrimos un editor de texto plano (no aplica aplicaciones de ofimática como LibreOffice, WPS, FreeOffice, etc) en este caso recomiendo gedit (editor de textos).
+* Abrimos un editor de texto plano (no aplica aplicaciones de ofimática como LibreOffice, WPS, FreeOffice, etc) en este caso recomiendo gedit (editor de textos, también tenemos vi, vim, nano, etc).
 
 * La primera linea que vamos a escribir es:
 #!/bin/bash
